@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedBook - Đặt lịch khám</title>
+    <link rel="stylesheet" href="./dist/output.css">
+</head>
+
+<body class="font-body text-ink">
+
+<!-- 1. Navbar -->
+<header class="border-b border-line bg-white">
+    <nav aria-label="Điều hướng chính" class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
+        <a href="#" class="font-display text-2xl font-bold text-brand-600">MedBook</a>
+
+        <ul class="hidden items-center gap-8 lg:flex">
+            <li><a href="#" class="text-sm font-medium text-ink hover:text-brand-600">Trang chủ</a></li>
+            <li><a href="#features" class="text-sm font-medium text-ink hover:text-brand-600">Tính năng</a></li>
+            <li><a href="#doctors" class="text-sm font-medium text-ink hover:text-brand-600">Bác sĩ</a></li>
+            <li><a href="#reviews" class="text-sm font-medium text-ink hover:text-brand-600">Đánh giá</a></li>
+            <li><a href="#faq" class="text-sm font-medium text-ink hover:text-brand-600">FAQ</a></li>
+        </ul>
+
+        <div class="flex items-center gap-3">
+            <a href="#" class="hidden text-sm font-semibold text-ink sm:block">Đăng nhập</a>
+            <a href="#" class="btn btn-primary">Đặt lịch</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<!-- 2. Hero -->
+<section aria-labelledby="hero-title" class="mx-auto grid max-w-6xl items-center gap-14 px-5 py-20 lg:grid-cols-2 lg:gap-16 lg:py-28">
+    <div class="flex flex-col gap-6">
+        <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">MEDBOOK</span>
+
+        <h1 id="hero-title" class="font-display text-4xl font-extrabold leading-tight text-ink sm:text-5xl lg:text-6xl">
+            Đặt lịch khám <span class="text-brand-600">nhanh chóng</span> và tiện lợi
+        </h1>
+
+        <p class="max-w-xl text-lg leading-8 text-muted">
+            Tìm bác sĩ phù hợp, chọn thời gian khám và quản lý lịch hẹn của bạn ngay trên một nền tảng.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+            <a href="#" class="btn btn-primary">Đặt lịch ngay</a>
+            <a href="#doctors" class="inline-flex items-center justify-center rounded-lg border border-line px-5 py-2.5 text-sm font-semibold text-ink hover:border-brand-500 hover:text-brand-600">Tìm bác sĩ</a>
+        </div>
+    </div>
+
+    <div class="flex justify-center lg:justify-end">
+        <div class="flex aspect-square w-full max-w-md items-center justify-center rounded-3xl bg-surface p-8">
+            <div class="text-center">
+                <div class="mb-4 text-7xl">👨‍⚕️</div>
+                <p class="font-display text-xl font-bold text-ink">Chăm sóc sức khỏe</p>
+                <p class="mt-2 text-sm text-muted">Đặt lịch khám dễ dàng hơn</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 3. Đối tác -->
+<section aria-labelledby="partners-title" class="border-y border-line bg-white">
+    <div class="mx-auto max-w-6xl px-5 py-12">
+        <h2 id="partners-title" class="text-center text-sm font-semibold uppercase tracking-wider text-muted">Được tin tưởng bởi các cơ sở y tế</h2>
+
+        <ul class="mt-8 flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
+            <li class="font-display text-xl font-bold text-ink">Vinmec</li>
+            <li class="font-display text-xl font-bold text-ink">Hoàn Mỹ</li>
+            <li class="font-display text-xl font-bold text-ink">MEDLATEC</li>
+            <li class="font-display text-xl font-bold text-ink">Family Medical</li>
+        </ul>
+    </div>
+</section>
+
+<!-- 4. Tính năng -->
+<section id="features" aria-labelledby="features-title" class="bg-surface">
+    <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28">
+        <div class="mx-auto max-w-2xl text-center">
+            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Tính năng</span>
+            <h2 id="features-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Mọi thứ bạn cần để đặt lịch khám</h2>
+            <p class="mt-4 text-lg leading-8 text-muted">MedBook giúp bạn tìm bác sĩ, chọn thời gian và quản lý lịch khám một cách đơn giản.</p>
+        </div>
+
+        <ul class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <li class="rounded-card border border-line bg-white p-6">
+                <div class="mb-5 text-4xl">🔎</div>
+                <h3 class="font-display text-xl font-bold text-ink">Tìm bác sĩ</h3>
+                <p class="mt-3 leading-7 text-muted">Tìm bác sĩ theo chuyên khoa và nhu cầu khám của bạn.</p>
+            </li>
+
+            <li class="rounded-card border border-line bg-white p-6">
+                <div class="mb-5 text-4xl">📅</div>
+                <h3 class="font-display text-xl font-bold text-ink">Chọn thời gian</h3>
+                <p class="mt-3 leading-7 text-muted">Xem lịch trống và chọn thời gian khám phù hợp.</p>
+            </li>
+
+            <li class="rounded-card border border-line bg-white p-6">
+                <div class="mb-5 text-4xl">✅</div>
+                <h3 class="font-display text-xl font-bold text-ink">Đặt lịch online</h3>
+                <p class="mt-3 leading-7 text-muted">Hoàn tất lịch hẹn nhanh chóng ngay trên website.</p>
+            </li>
+
+            <li class="rounded-card border border-line bg-white p-6">
+                <div class="mb-5 text-4xl">🔔</div>
+                <h3 class="font-display text-xl font-bold text-ink">Nhắc lịch</h3>
+                <p class="mt-3 leading-7 text-muted">Nhận thông tin nhắc trước ngày khám để không bỏ lỡ lịch hẹn.</p>
+            </li>
+
+            <li class="rounded-card border border-line bg-white p-6">
+                <div class="mb-5 text-4xl">📋</div>
+                <h3 class="font-display text-xl font-bold text-ink">Quản lý lịch hẹn</h3>
+                <p class="mt-3 leading-7 text-muted">Theo dõi và quản lý các lịch khám đã đặt.</p>
+            </li>
+
+            <li class="rounded-card border border-line bg-white p-6">
+                <div class="mb-5 text-4xl">👨‍⚕️</div>
+                <h3 class="font-display text-xl font-bold text-ink">Thông tin bác sĩ</h3>
+                <p class="mt-3 leading-7 text-muted">Xem thông tin và chuyên khoa của bác sĩ trước khi đặt lịch.</p>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- 5. Bác sĩ -->
+<section id="doctors" aria-labelledby="doctors-title" class="bg-white">
+    <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28">
+        <div class="mx-auto max-w-2xl text-center">
+            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Đội ngũ bác sĩ</span>
+            <h2 id="doctors-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Tìm bác sĩ phù hợp với bạn</h2>
+            <p class="mt-4 text-lg leading-8 text-muted">Khám phá các bác sĩ thuộc nhiều chuyên khoa và lựa chọn thời gian khám phù hợp.</p>
+        </div>
+
+        <ul class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <li class="rounded-card border border-line bg-white p-6">
+                <div class="flex items-center gap-4">
+                    <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-surface text-3xl">👨‍⚕️</div>
+                    <div>
+                        <h3 class="font-display text-lg font-bold text-ink">BS. Nguyễn Minh Anh</h3>
+                        <p class="mt-1 text-sm text-brand-600">Nội tổng quát</p>
+                    </div>
+                </div>
+                <p class="mt-5 leading-7 text-muted">Khám và tư vấn các vấn đề sức khỏe tổng quát cho người lớn.</p>
+                <a href="#" class="mt-5 inline-flex font-semibold text-brand-600 hover:text-brand-500">Xem lịch khám →</a>
+            </li>
+
+            <li class="rounded-card border border-line bg-white p-6">
+                <div class="flex items-center gap-4">
+                    <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-surface text-3xl">👨‍⚕️</div>
+                    <div>
+                        <h3 class="font-display text-lg font-bold text-ink">BS. Trần Hoàng Nam</h3>
+                        <p class="mt-1 text-sm text-brand-600">Tim mạch</p>
+                    </div>
+                </div>
+                <p class="mt-5 leading-7 text-muted">Tư vấn và thăm khám các vấn đề liên quan đến tim mạch.</p>
+                <a href="#" class="mt-5 inline-flex font-semibold text-brand-600 hover:text-brand-500">Xem lịch khám →</a>
+            </li>
+
+            <li class="rounded-card border border-line bg-white p-6">
+                <div class="flex items-center gap-4">
+                    <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-surface text-3xl">👩‍⚕️</div>
+                    <div>
+                        <h3 class="font-display text-lg font-bold text-ink">BS. Lê Thu Hà</h3>
+                        <p class="mt-1 text-sm text-brand-600">Nhi khoa</p>
+                    </div>
+                </div>
+                <p class="mt-5 leading-7 text-muted">Chăm sóc và tư vấn sức khỏe cho trẻ em ở nhiều độ tuổi.</p>
+                <a href="#" class="mt-5 inline-flex font-semibold text-brand-600 hover:text-brand-500">Xem lịch khám →</a>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- 6. Số liệu -->
+<section aria-labelledby="stats-title" class="bg-brand-600">
+    <div class="mx-auto max-w-6xl px-5 py-16">
+        <div class="mx-auto max-w-2xl text-center">
+            <h2 id="stats-title" class="font-display text-3xl font-bold text-white sm:text-4xl">MedBook trong những con số</h2>
+            <p class="mt-4 text-white/80">Ngày càng có nhiều người lựa chọn MedBook để quản lý lịch khám.</p>
+        </div>
+
+        <dl class="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="text-center">
+                <dt class="text-sm font-medium text-white/80">Lịch khám đã đặt</dt>
+                <dd class="mt-2 font-display text-4xl font-extrabold text-white">10,000+</dd>
+            </div>
+            <div class="text-center">
+                <dt class="text-sm font-medium text-white/80">Bác sĩ</dt>
+                <dd class="mt-2 font-display text-4xl font-extrabold text-white">120+</dd>
+            </div>
+            <div class="text-center">
+                <dt class="text-sm font-medium text-white/80">Cơ sở y tế</dt>
+                <dd class="mt-2 font-display text-4xl font-extrabold text-white">30+</dd>
+            </div>
+            <div class="text-center">
+                <dt class="text-sm font-medium text-white/80">Người dùng hài lòng</dt>
+                <dd class="mt-2 font-display text-4xl font-extrabold text-white">95%</dd>
+            </div>
+        </dl>
+    </div>
+</section>
+
+<!-- 7. Đánh giá -->
+<section id="reviews" aria-labelledby="reviews-title" class="bg-surface">
+    <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28">
+        <div class="mx-auto max-w-2xl text-center">
+            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Đánh giá</span>
+            <h2 id="reviews-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Người dùng nói gì về MedBook?</h2>
+            <p class="mt-4 text-lg leading-8 text-muted">Những trải nghiệm từ người dùng sau khi sử dụng dịch vụ đặt lịch khám.</p>
+        </div>
+
+        <figure class="mx-auto mt-12 max-w-3xl rounded-card border border-line bg-white p-8 text-center shadow-sm sm:p-10">
+            <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-600 text-2xl">💬</div>
+            <blockquote class="mt-6 font-display text-xl font-semibold leading-8 text-ink sm:text-2xl">
+                “MedBook giúp tôi tìm bác sĩ phù hợp và đặt lịch khám nhanh chóng mà không cần gọi điện.”
+            </blockquote>
+            <figcaption class="mt-6">
+                <span class="block font-semibold text-ink">Nguyễn Minh Anh</span>
+                <cite class="mt-1 block text-sm not-italic text-muted">Người dùng MedBook</cite>
+            </figcaption>
+        </figure>
+    </div>
+</section>
+
+<!-- 8. Pricing -->
+<section aria-labelledby="pricing-title" class="bg-white">
+    <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28">
+        <div class="mx-auto max-w-2xl text-center">
+            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Gói dịch vụ</span>
+            <h2 id="pricing-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Chọn gói phù hợp với bạn</h2>
+            <p class="mt-4 text-lg leading-8 text-muted">Lựa chọn gói dịch vụ phù hợp với nhu cầu sử dụng MedBook.</p>
+        </div>
+
+        <ul class="mt-12 grid items-stretch gap-6 lg:grid-cols-3">
+            <li class="flex h-full flex-col rounded-card border border-line bg-white p-6">
+                <h3 class="font-display text-xl font-bold text-ink">Cơ bản</h3>
+                <p class="mt-3 text-muted">Phù hợp với người dùng muốn đặt lịch khám đơn giản.</p>
+                <p class="mt-6 font-display text-4xl font-extrabold text-ink">Miễn phí</p>
+
+                <ul class="mt-6 flex flex-col gap-3">
+                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Tìm bác sĩ</li>
+                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Xem lịch khám</li>
+                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Đặt lịch online</li>
+                </ul>
+
+                <a href="#" class="mt-auto inline-flex items-center justify-center rounded-lg border border-line px-5 py-2.5 text-sm font-semibold text-ink hover:border-brand-500 hover:text-brand-600">Chọn gói</a>
+            </li>
+
+            <li class="flex h-full flex-col rounded-card border-2 border-brand-600 bg-white p-6">
+                <span class="w-fit rounded-full bg-brand-600 px-3 py-1 text-xs font-semibold text-white">Phổ biến</span>
+                <h3 class="mt-4 font-display text-xl font-bold text-ink">Tiện lợi</h3>
+                <p class="mt-3 text-muted">Phù hợp với người thường xuyên đặt lịch khám.</p>
+                <p class="mt-6 font-display text-4xl font-extrabold text-ink">49.000đ <span class="text-sm font-normal text-muted">/ tháng</span></p>
+
+                <ul class="mt-6 flex flex-col gap-3">
+                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Tìm bác sĩ</li>
+                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Đặt lịch online</li>
+                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Nhắc lịch khám</li>
+                </ul>
+
+                <a href="#" class="btn btn-primary mt-auto">Chọn gói</a>
+            </li>
+
+            <li class="flex h-full flex-col rounded-card border border-line bg-white p-6">
+                <h3 class="font-display text-xl font-bold text-ink">Premium</h3>
+                <p class="mt-3 text-muted">Dành cho người muốn có nhiều tiện ích hỗ trợ hơn.</p>
+                <p class="mt-6 font-display text-4xl font-extrabold text-ink">99.000đ <span class="text-sm font-normal text-muted">/ tháng</span></p>
+
+                <ul class="mt-6 flex flex-col gap-3">
+                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Tìm bác sĩ</li>
+                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Đặt lịch online</li>
+                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Nhắc lịch khám</li>
+                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Ưu tiên hỗ trợ</li>
+                </ul>
+
+                <a href="#" class="mt-auto inline-flex items-center justify-center rounded-lg border border-line px-5 py-2.5 text-sm font-semibold text-ink hover:border-brand-500 hover:text-brand-600">Chọn gói</a>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- 9. FAQ -->
+<section id="faq" aria-labelledby="faq-title" class="bg-surface">
+    <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28">
+        <div class="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
+            <div>
+                <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">FAQ</span>
+                <h2 id="faq-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Câu hỏi thường gặp</h2>
+                <p class="mt-4 leading-7 text-muted">Một số câu hỏi thường gặp khi sử dụng MedBook.</p>
+            </div>
+
+            <div class="flex flex-col gap-4">
+                <details class="group rounded-card border border-line bg-white p-6">
+                    <summary class="cursor-pointer list-none font-display font-semibold text-ink">Tôi có thể đặt lịch với bác sĩ nào?</summary>
+                    <p class="mt-4 leading-7 text-muted">Bạn có thể tìm và đặt lịch với các bác sĩ đang có lịch khám trên MedBook.</p>
+                </details>
+
+                <details class="group rounded-card border border-line bg-white p-6">
+                    <summary class="cursor-pointer list-none font-display font-semibold text-ink">Tôi có thể chọn thời gian khám không?</summary>
+                    <p class="mt-4 leading-7 text-muted">Có. Bạn có thể chọn ngày và thời gian còn trống của bác sĩ.</p>
+                </details>
+
+                <details class="group rounded-card border border-line bg-white p-6">
+                    <summary class="cursor-pointer list-none font-display font-semibold text-ink">Làm sao để hủy lịch khám?</summary>
+                    <p class="mt-4 leading-7 text-muted">Bạn có thể quản lý và hủy lịch khám trong phần lịch hẹn của mình.</p>
+                </details>
+
+                <details class="group rounded-card border border-line bg-white p-6">
+                    <summary class="cursor-pointer list-none font-display font-semibold text-ink">Tôi có cần gọi điện cho phòng khám không?</summary>
+                    <p class="mt-4 leading-7 text-muted">Không. Bạn có thể đặt lịch trực tiếp trên website.</p>
+                </details>
+
+                <details class="group rounded-card border border-line bg-white p-6">
+                    <summary class="cursor-pointer list-none font-display font-semibold text-ink">Tôi có nhận được thông báo nhắc lịch không?</summary>
+                    <p class="mt-4 leading-7 text-muted">Có. MedBook sẽ hỗ trợ nhắc bạn trước thời gian khám.</p>
+                </details>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 10. Cách hoạt động -->
+<section aria-labelledby="how-title" class="bg-white">
+    <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28">
+        <div class="mx-auto max-w-2xl text-center">
+            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Cách hoạt động</span>
+            <h2 id="how-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Đặt lịch khám chỉ với 3 bước</h2>
+            <p class="mt-4 text-lg leading-8 text-muted">Quy trình đơn giản giúp bạn đặt lịch khám nhanh chóng và thuận tiện.</p>
+        </div>
+
+        <ol class="mt-12 grid gap-8 md:grid-cols-3">
+            <li class="text-center">
+                <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-600 font-display text-xl font-bold text-white">1</div>
+                <h3 class="mt-5 font-display text-xl font-bold text-ink">Tìm bác sĩ</h3>
+                <p class="mt-3 leading-7 text-muted">Chọn chuyên khoa và tìm bác sĩ phù hợp với nhu cầu của bạn.</p>
+            </li>
+
+            <li class="text-center">
+                <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-600 font-display text-xl font-bold text-white">2</div>
+                <h3 class="mt-5 font-display text-xl font-bold text-ink">Chọn thời gian</h3>
+                <p class="mt-3 leading-7 text-muted">Xem lịch trống và chọn ngày, giờ khám phù hợp với bạn.</p>
+            </li>
+
+            <li class="text-center">
+                <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-600 font-display text-xl font-bold text-white">3</div>
+                <h3 class="mt-5 font-display text-xl font-bold text-ink">Xác nhận lịch</h3>
+                <p class="mt-3 leading-7 text-muted">Kiểm tra thông tin và xác nhận lịch khám của bạn.</p>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- CTA -->
+<section aria-labelledby="cta-title" class="bg-brand-600">
+    <div class="mx-auto max-w-6xl px-5 py-20 text-center lg:py-24">
+        <span class="text-sm font-semibold uppercase tracking-wider text-white/80">Bắt đầu ngay hôm nay</span>
+        <h2 id="cta-title" class="mt-3 font-display text-3xl font-bold text-white sm:text-4xl">Sẵn sàng đặt lịch khám?</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-lg leading-8 text-white/80">Tìm bác sĩ phù hợp và đặt lịch khám nhanh chóng với MedBook.</p>
+
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+            <a href="#" class="inline-flex items-center justify-center rounded-lg bg-white px-6 py-3 text-sm font-semibold text-brand-600 hover:bg-surface">Đặt lịch ngay</a>
+            <a href="#doctors" class="inline-flex items-center justify-center rounded-lg border border-white/40 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10">Xem bác sĩ</a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="border-t border-line bg-white">
+    <div class="mx-auto max-w-6xl px-5 py-12">
+        <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+            <div>
+                <a href="#" class="font-display text-2xl font-bold text-brand-600">MedBook</a>
+                <p class="mt-4 max-w-xs leading-7 text-muted">Nền tảng giúp bạn tìm bác sĩ và đặt lịch khám nhanh chóng, thuận tiện.</p>
+            </div>
+
+            <nav aria-labelledby="footer-product-title">
+                <h2 id="footer-product-title" class="font-display font-bold text-ink">Sản phẩm</h2>
+                <ul class="mt-4 flex flex-col gap-3">
+                    <li><a href="#doctors" class="text-sm text-muted hover:text-brand-600">Tìm bác sĩ</a></li>
+                    <li><a href="#" class="text-sm text-muted hover:text-brand-600">Đặt lịch</a></li>
+                    <li><a href="#" class="text-sm text-muted hover:text-brand-600">Lịch hẹn</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-labelledby="footer-support-title">
+                <h2 id="footer-support-title" class="font-display font-bold text-ink">Hỗ trợ</h2>
+                <ul class="mt-4 flex flex-col gap-3">
+                    <li><a href="#faq" class="text-sm text-muted hover:text-brand-600">FAQ</a></li>
+                    <li><a href="#" class="text-sm text-muted hover:text-brand-600">Hướng dẫn</a></li>
+                    <li><a href="#" class="text-sm text-muted hover:text-brand-600">Liên hệ</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-labelledby="footer-contact-title">
+                <h2 id="footer-contact-title" class="font-display font-bold text-ink">Liên hệ</h2>
+                <ul class="mt-4 flex flex-col gap-3">
+                    <li class="text-sm text-muted">TP. Hồ Chí Minh</li>
+                    <li><a href="mailto:support@medbook.vn" class="text-sm text-muted hover:text-brand-600">support@medbook.vn</a></li>
+                    <li><a href="tel:+84000000000" class="text-sm text-muted hover:text-brand-600">0000 000 000</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="mt-10 border-t border-line pt-6">
+            <p class="text-center text-sm text-muted">© 2026 MedBook. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-brand-600: #0F766E;
+    --color-brand-500: #14B8A6;
+    --color-accent-500: #38BDF8;
+
+    --color-ink: #172033;
+    --color-muted: #64748B;
+    --color-surface: #F8FAFC;
+    --color-line: #E2E8F0;
+
+    --font-display: "Poppins", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, sans-serif;
+
+    --radius-card: 0.875rem;
+}
+.btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold transition-colors;
+}
+
+.btn-primary {
+    @apply bg-brand-600 text-white hover:bg-brand-500;
+}
