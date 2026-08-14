@@ -175,84 +175,91 @@
     </section>
 
 
-<!-- 7. Đánh giá -->
-<section id="reviews" aria-labelledby="reviews-title" class="bg-surface">
-    <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28">
-        <div class="mx-auto max-w-2xl text-center">
-            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Đánh giá</span>
-            <h2 id="reviews-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Người dùng nói gì về MedBook?</h2>
-            <p class="mt-4 text-lg leading-8 text-muted">Những trải nghiệm từ người dùng sau khi sử dụng dịch vụ đặt lịch khám.</p>
+<!-- 7. Đánh giá (Tìm mục Đánh giá cũ của bạn và dán đè đoạn này vào) -->
+<section id="reviews" aria-labelledby="testimonial-heading" class="bg-white">
+    <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28 border-b border-line">
+        <div class="mx-auto max-w-3xl text-center">
+            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Chia sẻ người thật</span>
+            <h2 id="testimonial-heading" class="sr-only">Cảm nhận từ khách hàng sử dụng hệ thống MedBook</h2>
+            
+            <figure class="mt-8">
+                <blockquote class="font-display text-xl italic font-medium leading-9 text-ink">
+                    "Đưa con đi khám ở viện nhi trước đây là nỗi ác mộng, xếp hàng từ 5 giờ sáng bốc số. Lần này dùng MedBook chọn ca đúng 9h15, tới nơi quét mã QR là được gọi tên vào phòng khám luôn. Nhẹ nhàng cả mẹ lẫn con."
+                </blockquote>
+                <figcaption class="mt-6 flex flex-col items-center justify-center gap-1">
+                    <span class="font-bold text-ink">Chị Bùi Thị Mai Phương</span>
+                    <cite class="not-italic text-sm text-muted">Phụ huynh bé Đăng Khoa, Quận 3 HCMC</cite>
+                </figcaption>
+            </figure>
         </div>
-
-        <figure class="mx-auto mt-12 max-w-3xl rounded-card border border-line bg-white p-8 text-center shadow-sm sm:p-10">
-            <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-600 text-2xl">💬</div>
-            <blockquote class="mt-6 font-display text-xl font-semibold leading-8 text-ink sm:text-2xl">
-                “MedBook giúp tôi tìm bác sĩ phù hợp và đặt lịch khám nhanh chóng mà không cần gọi điện.”
-            </blockquote>
-            <figcaption class="mt-6">
-                <span class="block font-semibold text-ink">Nguyễn Minh Anh</span>
-                <cite class="mt-1 block text-sm not-italic text-muted">Người dùng MedBook</cite>
-            </figcaption>
-        </figure>
     </div>
 </section>
 
-<!-- 8. Pricing -->
-<section aria-labelledby="pricing-title" class="bg-white">
+
+<!-- 8. Bảng giá (Dán ngay dưới mục số 7 Đánh giá) -->
+<section id="pricing" aria-labelledby="pricing-title" class="bg-surface">
     <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28">
-        <div class="mx-auto max-w-2xl text-center">
-            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Gói dịch vụ</span>
-            <h2 id="pricing-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Chọn gói phù hợp với bạn</h2>
-            <p class="mt-4 text-lg leading-8 text-muted">Lựa chọn gói dịch vụ phù hợp với nhu cầu sử dụng MedBook.</p>
+        <div class="mx-auto max-w-2xl text-center mb-12">
+            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Chi phí minh bạch</span>
+            <h2 id="pricing-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Gói phần mềm cho phòng khám</h2>
         </div>
 
-        <ul class="mt-12 grid items-stretch gap-6 lg:grid-cols-3">
-            <li class="flex h-full flex-col rounded-card border border-line bg-white p-6">
-                <h3 class="font-display text-xl font-bold text-ink">Cơ bản</h3>
-                <p class="mt-3 text-muted">Phù hợp với người dùng muốn đặt lịch khám đơn giản.</p>
-                <p class="mt-6 font-display text-4xl font-extrabold text-ink">Miễn phí</p>
-
-                <ul class="mt-6 flex flex-col gap-3">
-                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Tìm bác sĩ</li>
-                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Xem lịch khám</li>
-                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Đặt lịch online</li>
+        <ul class="grid items-stretch gap-6 lg:grid-cols-3">
+            <!-- Gói 1 -->
+            <li class="rounded-card border border-line bg-white p-8 flex h-full flex-col">
+                <h3 class="font-display text-lg font-bold text-ink">Khởi nghiệp</h3>
+                <p class="mt-4 flex items-baseline text-ink">
+                    <span class="font-display text-4xl font-extrabold tracking-tight">0đ</span>
+                </p>
+                <p class="mt-2 text-sm text-muted">Dành cho bác sĩ mở phòng mạch tư khám ngoài giờ nhỏ.</p>
+                
+                <ul class="mt-6 space-y-4 border-t border-line pt-6 text-sm text-muted flex-1">
+                    <li>✓ Đặt tối đa 30 lịch hẹn thực tế/tháng</li>
+                    <li>✓ Gửi tin nhắn SMS nhắc lịch thủ công</li>
+                    <li>✓ Xuất báo cáo doanh thu cơ bản file Excel</li>
                 </ul>
-
-                <a href="#" class="mt-auto inline-flex items-center justify-center rounded-lg border border-line px-5 py-2.5 text-sm font-semibold text-ink hover:border-brand-500 hover:text-brand-600">Chọn gói</a>
+                <a href="#" class="btn border border-line text-ink hover:border-brand-500 hover:text-brand-600 mt-auto">Đăng ký miễn phí</a>
             </li>
 
-            <li class="flex h-full flex-col rounded-card border-2 border-brand-600 bg-white p-6">
-                <span class="w-fit rounded-full bg-brand-600 px-3 py-1 text-xs font-semibold text-white">Phổ biến</span>
-                <h3 class="mt-4 font-display text-xl font-bold text-ink">Tiện lợi</h3>
-                <p class="mt-3 text-muted">Phù hợp với người thường xuyên đặt lịch khám.</p>
-                <p class="mt-6 font-display text-4xl font-extrabold text-ink">49.000đ <span class="text-sm font-normal text-muted">/ tháng</span></p>
-
-                <ul class="mt-6 flex flex-col gap-3">
-                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Tìm bác sĩ</li>
-                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Đặt lịch online</li>
-                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Nhắc lịch khám</li>
+            <!-- Gói 2 -->
+            <li class="rounded-card bg-white p-8 flex h-full flex-col relative ring-2 ring-brand-600 shadow-sm">
+                <span class="badge absolute -top-3 left-6 rounded-full bg-brand-600 text-white text-xs font-semibold px-3 py-1">Khuyên dùng</span>
+                <h3 class="font-display text-lg font-bold text-brand-600">Chuyên nghiệp</h3>
+                <p class="mt-4 flex items-baseline text-ink">
+                    <span class="font-display text-4xl font-extrabold tracking-tight">550.000đ</span>
+                    <span class="ml-1 text-sm font-semibold text-muted">/tháng</span>
+                </p>
+                <p class="mt-2 text-sm text-muted">Giải pháp tối ưu cho phòng khám đa khoa đa chuyên khoa.</p>
+                
+                <ul class="mt-6 space-y-4 border-t border-line pt-6 text-sm text-muted flex-1">
+                    <li class="text-ink font-medium">✓ Không giới hạn số lượng đặt lịch hẹn</li>
+                    <li>✓ Tổng đài tự động gửi tin nhắn nhắc ca qua Zalo OA</li>
+                    <li>✓ Đồng bộ hồ sơ bệnh án điện tử nội bộ bảo mật</li>
+                    <li>✓ Hỗ trợ kết nối máy in hóa đơn, đầu quét QR</li>
                 </ul>
-
-                <a href="#" class="btn btn-primary mt-auto">Chọn gói</a>
+                <a href="#" class="btn btn-primary mt-auto">Dùng thử 14 ngày</a>
             </li>
 
-            <li class="flex h-full flex-col rounded-card border border-line bg-white p-6">
-                <h3 class="font-display text-xl font-bold text-ink">Premium</h3>
-                <p class="mt-3 text-muted">Dành cho người muốn có nhiều tiện ích hỗ trợ hơn.</p>
-                <p class="mt-6 font-display text-4xl font-extrabold text-ink">99.000đ <span class="text-sm font-normal text-muted">/ tháng</span></p>
-
-                <ul class="mt-6 flex flex-col gap-3">
-                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Tìm bác sĩ</li>
-                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Đặt lịch online</li>
-                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Nhắc lịch khám</li>
-                    <li class="flex gap-2 text-sm text-ink"><span class="text-brand-600">✓</span>Ưu tiên hỗ trợ</li>
+            <!-- Gói 3 -->
+            <li class="rounded-card border border-line bg-white p-8 flex h-full flex-col">
+                <h3 class="font-display text-lg font-bold text-ink">Liên viện</h3>
+                <p class="mt-4 flex items-baseline text-ink">
+                    <span class="font-display text-4xl font-extrabold tracking-tight">Thương lượng</span>
+                </p>
+                <p class="mt-2 text-sm text-muted">Hệ thống phân luồng máy chủ riêng biệt cho bệnh viện đa khoa lớn.</p>
+                
+                <ul class="mt-6 space-y-4 border-t border-line pt-6 text-sm text-muted flex-1">
+                    <li>✓ Toàn bộ lõi tính năng của gói Chuyên nghiệp</li>
+                    <li>✓ Phân ca trực thông minh cho hơn 100 bác sĩ</li>
+                    <li>✓ API kết nối trực tiếp cổng dữ liệu BHYT quốc gia</li>
+                    <li>✓ Kỹ sư trực ca hỗ trợ vận hành hệ thống 24/7</li>
                 </ul>
-
-                <a href="#" class="mt-auto inline-flex items-center justify-center rounded-lg border border-line px-5 py-2.5 text-sm font-semibold text-ink hover:border-brand-500 hover:text-brand-600">Chọn gói</a>
+                <a href="#" class="btn border border-line text-ink hover:border-brand-500 hover:text-brand-600 mt-auto">Liên hệ khảo sát</a>
             </li>
         </ul>
     </div>
 </section>
+
 
 <!-- 9. FAQ -->
 <section id="faq" aria-labelledby="faq-title" class="bg-surface">
