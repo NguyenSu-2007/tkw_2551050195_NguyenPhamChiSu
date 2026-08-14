@@ -128,83 +128,52 @@
 </section>
 
 
-<!-- 5. Bác sĩ -->
-<section id="doctors" aria-labelledby="doctors-title" class="bg-white">
-    <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28">
-        <div class="mx-auto max-w-2xl text-center">
-            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Đội ngũ bác sĩ</span>
-            <h2 id="doctors-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Tìm bác sĩ phù hợp với bạn</h2>
-            <p class="mt-4 text-lg leading-8 text-muted">Khám phá các bác sĩ thuộc nhiều chuyên khoa và lựa chọn thời gian khám phù hợp.</p>
+    <!-- 5. Khối số liệu (Sử dụng cấu trúc dl/dt/dd và kỹ thuật đảo thứ tự hiển thị order-2) -->
+    <section id="clinic-stats" aria-labelledby="stats-heading" class="bg-surface border-y border-line">
+        <div class="mx-auto max-w-6xl px-5 py-16">
+            <h2 id="stats-heading" class="sr-only">Số liệu hoạt động thực tế</h2>
+            <!-- divide-x giúp tự động kẻ vạch ngăn giữa các cột cực kỳ sạch sẽ -->
+            <dl class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-x divide-line">
+                <div class="flex flex-col">
+                    <dt class="order-2 mt-2 text-sm text-muted">Bệnh viện tích hợp</dt>
+                    <dd class="font-display text-4xl font-extrabold text-brand-600">85</dd>
+                </div>
+                <div class="flex flex-col">
+                    <dt class="order-2 mt-2 text-sm text-muted">Bác sĩ xác thực</dt>
+                    <dd class="font-display text-4xl font-extrabold text-brand-600">1,200+</dd>
+                </div>
+                <div class="flex flex-col">
+                    <dt class="order-2 mt-2 text-sm text-muted">Lịch hẹn hoàn tất</dt>
+                    <dd class="font-display text-4xl font-extrabold text-brand-600">450K</dd>
+                </div>
+                <div class="flex flex-col">
+                    <dt class="order-2 mt-2 text-sm text-muted">Tiết kiệm thời gian</dt>
+                    <dd class="font-display text-4xl font-extrabold text-brand-600">2.5h / ca</dd>
+                </div>
+            </dl>
         </div>
+    </section>
 
-        <ul class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            <li class="rounded-card border border-line bg-white p-6">
-                <div class="flex items-center gap-4">
-                    <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-surface text-3xl">👨‍⚕️</div>
-                    <div>
-                        <h3 class="font-display text-lg font-bold text-ink">BS. Nguyễn Minh Anh</h3>
-                        <p class="mt-1 text-sm text-brand-600">Nội tổng quát</p>
-                    </div>
-                </div>
-                <p class="mt-5 leading-7 text-muted">Khám và tư vấn các vấn đề sức khỏe tổng quát cho người lớn.</p>
-                <a href="#" class="mt-5 inline-flex font-semibold text-brand-600 hover:text-brand-500">Xem lịch khám →</a>
-            </li>
-
-            <li class="rounded-card border border-line bg-white p-6">
-                <div class="flex items-center gap-4">
-                    <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-surface text-3xl">👨‍⚕️</div>
-                    <div>
-                        <h3 class="font-display text-lg font-bold text-ink">BS. Trần Hoàng Nam</h3>
-                        <p class="mt-1 text-sm text-brand-600">Tim mạch</p>
-                    </div>
-                </div>
-                <p class="mt-5 leading-7 text-muted">Tư vấn và thăm khám các vấn đề liên quan đến tim mạch.</p>
-                <a href="#" class="mt-5 inline-flex font-semibold text-brand-600 hover:text-brand-500">Xem lịch khám →</a>
-            </li>
-
-            <li class="rounded-card border border-line bg-white p-6">
-                <div class="flex items-center gap-4">
-                    <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-surface text-3xl">👩‍⚕️</div>
-                    <div>
-                        <h3 class="font-display text-lg font-bold text-ink">BS. Lê Thu Hà</h3>
-                        <p class="mt-1 text-sm text-brand-600">Nhi khoa</p>
-                    </div>
-                </div>
-                <p class="mt-5 leading-7 text-muted">Chăm sóc và tư vấn sức khỏe cho trẻ em ở nhiều độ tuổi.</p>
-                <a href="#" class="mt-5 inline-flex font-semibold text-brand-600 hover:text-brand-500">Xem lịch khám →</a>
-            </li>
-        </ul>
-    </div>
-</section>
-
-<!-- 6. Số liệu -->
-<section aria-labelledby="stats-title" class="bg-brand-600">
-    <div class="mx-auto max-w-6xl px-5 py-16">
-        <div class="mx-auto max-w-2xl text-center">
-            <h2 id="stats-title" class="font-display text-3xl font-bold text-white sm:text-4xl">MedBook trong những con số</h2>
-            <p class="mt-4 text-white/80">Ngày càng có nhiều người lựa chọn MedBook để quản lý lịch khám.</p>
+    <!-- 6. Khối Cảm nhận (Sử dụng đúng hệ thẻ ngữ nghĩa figure/blockquote/cite) -->
+    <section id="testimonials" aria-labelledby="testimonial-heading" class="bg-white">
+        <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28 border-b border-line">
+            <div class="mx-auto max-w-3xl text-center">
+                <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Chia sẻ người thật</span>
+                <h2 id="testimonial-heading" class="sr-only">Cảm nhận từ khách hàng sử dụng hệ thống MedBook</h2>
+                
+                <figure class="mt-8">
+                    <blockquote class="font-display text-xl italic font-medium leading-9 text-ink">
+                        "Đưa con đi khám ở viện nhi trước đây là nỗi ác mộng, xếp hàng từ 5 giờ sáng bốc số. Lần này dùng MedBook chọn ca đúng 9h15, tới nơi quét mã QR là được gọi tên vào phòng khám luôn. Nhẹ nhàng cả mẹ lẫn con."
+                    </blockquote>
+                    <figcaption class="mt-6 flex flex-col items-center justify-center gap-1">
+                        <span class="font-bold text-ink">Chị Bùi Thị Mai Phương</span>
+                        <cite class="not-italic text-sm text-muted">Phụ huynh bé Đăng Khoa, Quận 3 HCMC</cite>
+                    </figcaption>
+                </figure>
+            </div>
         </div>
+    </section>
 
-        <dl class="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            <div class="text-center">
-                <dt class="text-sm font-medium text-white/80">Lịch khám đã đặt</dt>
-                <dd class="mt-2 font-display text-4xl font-extrabold text-white">10,000+</dd>
-            </div>
-            <div class="text-center">
-                <dt class="text-sm font-medium text-white/80">Bác sĩ</dt>
-                <dd class="mt-2 font-display text-4xl font-extrabold text-white">120+</dd>
-            </div>
-            <div class="text-center">
-                <dt class="text-sm font-medium text-white/80">Cơ sở y tế</dt>
-                <dd class="mt-2 font-display text-4xl font-extrabold text-white">30+</dd>
-            </div>
-            <div class="text-center">
-                <dt class="text-sm font-medium text-white/80">Người dùng hài lòng</dt>
-                <dd class="mt-2 font-display text-4xl font-extrabold text-white">95%</dd>
-            </div>
-        </dl>
-    </div>
-</section>
 
 <!-- 7. Đánh giá -->
 <section id="reviews" aria-labelledby="reviews-title" class="bg-surface">
