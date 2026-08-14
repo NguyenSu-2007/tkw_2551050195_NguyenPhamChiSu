@@ -61,68 +61,72 @@
     </div>
 </section>
 
-<!-- 3. Đối tác -->
+<!-- 3. Đối tác (Flexbox Wrap Layout cho dải logo dài ngắn khác nhau) -->
 <section aria-labelledby="partners-title" class="border-y border-line bg-white">
     <div class="mx-auto max-w-6xl px-5 py-12">
-        <h2 id="partners-title" class="text-center text-sm font-semibold uppercase tracking-wider text-muted">Được tin tưởng bởi các cơ sở y tế</h2>
+        <h2 id="partners-title" class="text-center text-sm font-semibold uppercase tracking-wider text-muted">Kết nối trực tiếp hệ thống bệnh viện lớn</h2>
 
+        <!-- Dải logo dùng flex-wrap tự xuống dòng chuẩn Nhiệm vụ 2 -->
         <ul class="mt-8 flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
-            <li class="font-display text-xl font-bold text-ink">Vinmec</li>
-            <li class="font-display text-xl font-bold text-ink">Hoàn Mỹ</li>
-            <li class="font-display text-xl font-bold text-ink">MEDLATEC</li>
-            <li class="font-display text-xl font-bold text-ink">Family Medical</li>
+            <li class="font-display text-xl font-bold text-slate-400 hover:text-ink transition-colors">BV Chợ Rẫy</li>
+            <li class="font-display text-xl font-bold text-slate-400 hover:text-ink transition-colors">Đại học Y Dược</li>
+            <li class="font-display text-xl font-bold text-slate-400 hover:text-ink transition-colors">Nhi Đồng 1</li>
+            <li class="font-display text-xl font-bold text-slate-400 hover:text-ink transition-colors">Từ Dũ HCMC</li>
         </ul>
     </div>
 </section>
 
-<!-- 4. Tính năng -->
+<!-- 4. Tính năng (Grid Layout cho lưới đều nhau) -->
 <section id="features" aria-labelledby="features-title" class="bg-surface">
     <div class="mx-auto max-w-6xl px-5 py-20 lg:py-28">
         <div class="mx-auto max-w-2xl text-center">
-            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Tính năng</span>
-            <h2 id="features-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Mọi thứ bạn cần để đặt lịch khám</h2>
-            <p class="mt-4 text-lg leading-8 text-muted">MedBook giúp bạn tìm bác sĩ, chọn thời gian và quản lý lịch khám một cách đơn giản.</p>
+            <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Hệ sinh thái tiện ích</span>
+            <h2 id="features-title" class="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">Giải quyết triệt để nỗi lo đi khám viện</h2>
+            <p class="mt-4 text-lg leading-8 text-muted">Tối ưu hóa quy trình thủ tục từ lúc đăng ký ở nhà cho đến khi cầm kết quả thuốc trên tay.</p>
         </div>
 
+        <!-- Lưới tính năng viết 3 mốc responsive chuẩn Nhiệm vụ 2 -->
         <ul class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <li class="rounded-card border border-line bg-white p-6">
-                <div class="mb-5 text-4xl">🔎</div>
-                <h3 class="font-display text-xl font-bold text-ink">Tìm bác sĩ</h3>
-                <p class="mt-3 leading-7 text-muted">Tìm bác sĩ theo chuyên khoa và nhu cầu khám của bạn.</p>
+                <!-- Dùng h-11 w-11 và place-items-center căn giữa icon ngắn nhất, thêm aria-hidden để tránh nhiễu máy đọc -->
+                <span class="grid h-11 w-11 place-items-center rounded-lg bg-teal-50 text-brand-600 text-xl" aria-hidden="true">🩺</span>
+                <h3 class="mt-5 font-display text-xl font-bold text-ink">Bộ lọc chuyên sâu</h3>
+                <p class="mt-3 text-sm leading-6 text-muted">Tìm kiếm chính xác bác sĩ theo triệu chứng như ho khan, đau khớp, sản nhi.</p>
             </li>
 
             <li class="rounded-card border border-line bg-white p-6">
-                <div class="mb-5 text-4xl">📅</div>
-                <h3 class="font-display text-xl font-bold text-ink">Chọn thời gian</h3>
-                <p class="mt-3 leading-7 text-muted">Xem lịch trống và chọn thời gian khám phù hợp.</p>
+                <span class="grid h-11 w-11 place-items-center rounded-lg bg-teal-50 text-brand-600 text-xl" aria-hidden="true">🕒</span>
+                <h3 class="mt-5 font-display text-xl font-bold text-ink">Hẹn giờ chính xác</h3>
+                <p class="mt-3 text-sm leading-6 text-muted">Lịch khám chia nhỏ theo từng khung 15 phút, cam kết không trễ giờ của bệnh nhân.</p>
             </li>
 
             <li class="rounded-card border border-line bg-white p-6">
-                <div class="mb-5 text-4xl">✅</div>
-                <h3 class="font-display text-xl font-bold text-ink">Đặt lịch online</h3>
-                <p class="mt-3 leading-7 text-muted">Hoàn tất lịch hẹn nhanh chóng ngay trên website.</p>
+                <span class="grid h-11 w-11 place-items-center rounded-lg bg-teal-50 text-brand-600 text-xl" aria-hidden="true">💳</span>
+                <h3 class="mt-5 font-display text-xl font-bold text-ink">Thanh toán viện phí</h3>
+                <p class="mt-3 text-sm leading-6 text-muted">Tích hợp ví điện tử, ATM, Apple Pay. Khám xong tự động trừ tiền không cần xếp hàng.</p>
             </li>
 
             <li class="rounded-card border border-line bg-white p-6">
-                <div class="mb-5 text-4xl">🔔</div>
-                <h3 class="font-display text-xl font-bold text-ink">Nhắc lịch</h3>
-                <p class="mt-3 leading-7 text-muted">Nhận thông tin nhắc trước ngày khám để không bỏ lỡ lịch hẹn.</p>
+                <span class="grid h-11 w-11 place-items-center rounded-lg bg-teal-50 text-brand-600 text-xl" aria-hidden="true">📲</span>
+                <h3 class="mt-5 font-display text-xl font-bold text-ink">Nhắc lịch tự động</h3>
+                <p class="mt-3 text-sm leading-6 text-muted">Tin nhắn SMS và Zalo nhắc nhở lịch hẹn, dặn dò nhịn ăn trước khi xét nghiệm máu.</p>
             </li>
 
             <li class="rounded-card border border-line bg-white p-6">
-                <div class="mb-5 text-4xl">📋</div>
-                <h3 class="font-display text-xl font-bold text-ink">Quản lý lịch hẹn</h3>
-                <p class="mt-3 leading-7 text-muted">Theo dõi và quản lý các lịch khám đã đặt.</p>
+                <span class="grid h-11 w-11 place-items-center rounded-lg bg-teal-50 text-brand-600 text-xl" aria-hidden="true">📂</span>
+                <h3 class="mt-5 font-display text-xl font-bold text-ink">Hồ sơ trọn đời</h3>
+                <p class="mt-3 text-sm leading-6 text-muted">Lưu trữ đơn thuốc, chỉ số xét nghiệm, ảnh chụp X-quang bảo mật, tra cứu mọi lúc.</p>
             </li>
 
             <li class="rounded-card border border-line bg-white p-6">
-                <div class="mb-5 text-4xl">👨‍⚕️</div>
-                <h3 class="font-display text-xl font-bold text-ink">Thông tin bác sĩ</h3>
-                <p class="mt-3 leading-7 text-muted">Xem thông tin và chuyên khoa của bác sĩ trước khi đặt lịch.</p>
+                <span class="grid h-11 w-11 place-items-center rounded-lg bg-teal-50 text-brand-600 text-xl" aria-hidden="true">💊</span>
+                <h3 class="mt-5 font-display text-xl font-bold text-xl" aria-hidden="true">Tư vấn đơn thuốc</h3>
+                <p class="mt-3 text-sm leading-6 text-muted">Hỗ trợ kết nối mua thuốc chuẩn GPP giao tận nhà sau khi kết thúc buổi khám.</p>
             </li>
         </ul>
     </div>
 </section>
+
 
 <!-- 5. Bác sĩ -->
 <section id="doctors" aria-labelledby="doctors-title" class="bg-white">
