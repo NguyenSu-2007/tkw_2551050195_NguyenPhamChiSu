@@ -24,3 +24,8 @@
 .btn-primary {
     @apply bg-brand-600 text-white hover:bg-brand-500;
 }
+@layer utilities {
+  .section-container {
+    @apply mx-auto w-full max-w-6xl px-5 py-20 lg:py-28;
+  }
+}
